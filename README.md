@@ -146,46 +146,6 @@ aivoa-complaint-system/
 └── README.md
 ```
 
-## 5. Setup & run
-
-### Backend
-
-```bash
-cd backend
-python -m venv venv && source venv/bin/activate   # optional but recommended
-pip install -r requirements.txt
-
-cp .env.example .env
-# then edit .env:
-#   GROQ_API_KEY=<your key from https://console.groq.com>
-#   DATABASE_URL=postgresql+psycopg2://postgres:postgres@localhost:5432/aivoa_complaints
-#   (or point at MySQL: mysql+pymysql://user:pass@host/db)
-
-# make sure Postgres (or MySQL) is running and the DB exists, then:
-python -m app.seed_data          # loads 3 fabricated sample complaints
-uvicorn app.main:app --reload --port 8000
-```
-
-API docs available at `http://localhost:8000/docs` (FastAPI Swagger UI).
-
-### Frontend
-
-```bash
-cd frontend
-npm install
-cp .env.example .env             # REACT_APP_API_BASE=http://localhost:8000
-npm start
-```
-
-App runs at `http://localhost:3000`.
-
-### Or with Docker Compose
-
-```bash
-cp backend/.env.example backend/.env   # set your GROQ_API_KEY first
-docker compose up --build
-```
-
 ### Trying it out
 
 1. Open `http://localhost:3000` — you'll see the 3 seeded sample complaints.
