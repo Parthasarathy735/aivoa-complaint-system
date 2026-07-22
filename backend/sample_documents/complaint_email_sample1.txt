@@ -1,0 +1,13 @@
+From: pharmacycare@example.com
+To: complaints@aivoa-demo-pharma.com
+Subject: Discoloration in Amoxicillin capsules - Batch B-2245
+
+Hello,
+
+I am writing regarding batch B-2245 of Amoxicillin 500mg capsules. Several
+capsules in the bottle appear to have a yellowish discoloration compared to
+the rest. Patient has not consumed the affected capsules. Please advise.
+
+Regards,
+Pharmacy Care Ltd
+pharmacycare@example.com
